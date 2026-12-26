@@ -1,0 +1,215 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: VAKYR Football Widgets 1.0.0
+"
+"MIME-Version: 1.0
+"
+"Content-Type: text/plain; charset=UTF-8
+"
+"Content-Transfer-Encoding: 8bit
+"
+"Language: 
+"
+"X-Domain: vakyr-football-widgets
+"
+
+msgid "Settings"
+msgstr ""
+
+msgid "VAKYR – football probabilities"
+msgstr ""
+
+msgid "Free match probabilities and predicted league table from VAKYR. Statistical estimates, not guarantees. 18+."
+msgstr ""
+
+msgid "What to show"
+msgstr ""
+
+msgid "Look and language"
+msgstr ""
+
+msgid "Affiliate programme"
+msgstr ""
+
+msgid "Show"
+msgstr ""
+
+msgid "Matches (today, or the next ones)"
+msgstr ""
+
+msgid "One match"
+msgstr ""
+
+msgid "Predicted table"
+msgstr ""
+
+msgid "League"
+msgstr ""
+
+msgid "The biggest matches of all leagues"
+msgstr ""
+
+msgid "Or one team (number)"
+msgstr ""
+
+msgid "The number in the address of the team page on vakyr.com, for example 489 in vakyr.com/team/489. With a team, the league is ignored and at most 3 matches are shown."
+msgstr ""
+
+msgid "How many matches"
+msgstr ""
+
+msgid "Match ID"
+msgstr ""
+
+msgid "The last part of the address of the match page on vakyr.com."
+msgstr ""
+
+msgid "Colours"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Widget language"
+msgstr ""
+
+msgid "Default from the settings (%s)"
+msgstr ""
+
+msgid "Affiliate code (optional)"
+msgstr ""
+
+msgid "Empty = the code saved in Settings → VAKYR (%s)."
+msgstr ""
+
+msgid "Only for members of the VAKYR Affiliate programme. With a code the widget is advertising for VAKYR and the disclosure is written above it. Works in Italian, English and Spanish."
+msgstr ""
+
+msgid "Write the match ID in the side panel."
+msgstr ""
+
+msgid "matches"
+msgstr ""
+
+msgid "Team"
+msgstr ""
+
+msgid "the match ID is missing or not valid. Copy it from the address of the match page on vakyr.com."
+msgstr ""
+
+msgid "choose a league for the predicted table: serie-a, premier-league, laliga, bundesliga or ligue-1."
+msgstr ""
+
+msgid "Default widget language"
+msgstr ""
+
+msgid "Default affiliate code (optional)"
+msgstr ""
+
+msgid "The affiliate code was not saved: it must be 4 to 12 letters or digits, with no spaces."
+msgstr ""
+
+msgid "VAKYR Widget"
+msgstr ""
+
+msgid "Used when a shortcode or a block does not choose a language. Team and league names are never translated."
+msgstr ""
+
+msgid "Only if you are in the VAKYR Affiliate programme. Leave it empty otherwise: the widget works the same and stays free."
+msgstr ""
+
+msgid "With a code, the widget is advertising for VAKYR: the plugin writes the affiliate disclosure above every widget, and the links of the widget go through your invite. The code works only for widgets in Italian, English and Spanish."
+msgstr ""
+
+msgid "The plugin does not contact VAKYR to check the code. If the code is not active, VAKYR ignores it and the widget is shown without your invite."
+msgstr ""
+
+msgid "Free football probabilities from VAKYR on your site: match probabilities (1X2, Over 2.5, BTTS) and the predicted league table. They update by themselves."
+msgstr ""
+
+msgid "How to show the widget"
+msgstr ""
+
+msgid "In the block editor, add the block «VAKYR – football probabilities» and choose what to show in the side panel. Anywhere else, use the shortcode:"
+msgstr ""
+
+msgid "The 5 biggest matches (today, or the next ones)."
+msgstr ""
+
+msgid "Three matches of one league."
+msgstr ""
+
+msgid "The next matches of one team. The number is the one in the address of the team page on vakyr.com (vakyr.com/team/489)."
+msgstr ""
+
+msgid "One match. The ID is the last part of the address of the match page on vakyr.com."
+msgstr ""
+
+msgid "Predicted table: serie-a, premier-league, laliga, bundesliga, ligue-1."
+msgstr ""
+
+msgid "Light colours (default: dark) · language of this widget (it, en, es, de, fr) · affiliate code of this widget."
+msgstr ""
+
+msgid "League keys:"
+msgstr ""
+
+msgid "Good to know"
+msgstr ""
+
+msgid "The widget is free and stays free. The numbers are statistical estimates, not guarantees. For adults only (18+)."
+msgstr ""
+
+msgid "VAKYR is not a betting operator, does not take bets and does not invite anyone to gamble."
+msgstr ""
+
+msgid "The widget is a frame served by vakyr.com (protected by Cloudflare). The plugin itself collects nothing and contacts no server. If your privacy policy lists third-party services, mention vakyr.com and Cloudflare."
+msgstr ""
+
+msgid "Shows the free VAKYR widget on your site: match probabilities (1X2, Over 2.5, BTTS) and the predicted league table. Statistical estimates, not guarantees. 18+."
+msgstr ""
+
+msgid "The widget is shown on the published page and in the page preview. Nothing is loaded from vakyr.com inside the editor."
+msgstr ""
+
+msgid "Credit line"
+msgstr ""
+
+msgid "Show the line «Probabilities by VAKYR», with a link to vakyr.com, under each widget"
+msgstr ""
+
+msgid "Off until you turn it on: the choice is yours. The line is written in the language of the widget. With an affiliate code, its link goes through your invite."
+msgstr ""
+
+msgid "VAKYR asks one thing: do not place the widget on gambling or betting sites, or next to gambling offers or operator ads."
+msgstr ""
+
+msgid "VAKYR Football Widgets"
+msgstr ""
+
+msgctxt "block title"
+msgid "VAKYR – football probabilities"
+msgstr ""
+
+msgctxt "block description"
+msgid "Free match probabilities and predicted league table from VAKYR. Statistical estimates, not guarantees. 18+."
+msgstr ""
+
+msgctxt "block keyword"
+msgid "football"
+msgstr ""
+
+msgctxt "block keyword"
+msgid "soccer"
+msgstr ""
+
+msgctxt "block keyword"
+msgid "calcio"
+msgstr ""
+
+msgctxt "block keyword"
+msgid "probabilities"
+msgstr ""

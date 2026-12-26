@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "vakyr/widget",
+	"title": "VAKYR – football probabilities",
+	"category": "embed",
+	"icon": "chart-bar",
+	"description": "Free match probabilities and predicted league table from VAKYR. Statistical estimates, not guarantees. 18+.",
+	"keywords": [ "football", "soccer", "calcio", "probabilities" ],
+	"textdomain": "vakyr-football-widgets",
+	"attributes": {
+		"tipo": { "type": "string", "default": "oggi" },
+		"lega": { "type": "string", "default": "" },
+		"squadra": { "type": "string", "default": "" },
+		"partita": { "type": "string", "default": "" },
+		"classifica": { "type": "string", "default": "serie-a" },
+		"n": { "type": "number", "default": 5 },
+		"tema": { "type": "string", "default": "scuro" },
+		"lingua": { "type": "string", "default": "" },
+		"codice": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"customClassName": false,
+		"reusable": true
+	}
+}

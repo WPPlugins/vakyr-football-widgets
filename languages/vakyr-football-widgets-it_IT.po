@@ -1,0 +1,215 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: VAKYR Football Widgets 1.0.0
+"
+"MIME-Version: 1.0
+"
+"Content-Type: text/plain; charset=UTF-8
+"
+"Content-Transfer-Encoding: 8bit
+"
+"Language: it_IT
+"
+"X-Domain: vakyr-football-widgets
+"
+
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid "VAKYR – football probabilities"
+msgstr "VAKYR – probabilità calcio"
+
+msgid "Free match probabilities and predicted league table from VAKYR. Statistical estimates, not guarantees. 18+."
+msgstr "Probabilità delle partite e classifica prevista di VAKYR, gratis. Stime statistiche, non garanzie. 18+."
+
+msgid "What to show"
+msgstr "Cosa mostrare"
+
+msgid "Look and language"
+msgstr "Colori e lingua"
+
+msgid "Affiliate programme"
+msgstr "Programma Affiliati"
+
+msgid "Show"
+msgstr "Mostra"
+
+msgid "Matches (today, or the next ones)"
+msgstr "Partite (di oggi, o le prossime)"
+
+msgid "One match"
+msgstr "Una partita"
+
+msgid "Predicted table"
+msgstr "Classifica prevista"
+
+msgid "League"
+msgstr "Campionato"
+
+msgid "The biggest matches of all leagues"
+msgstr "Le partite più importanti di tutti i campionati"
+
+msgid "Or one team (number)"
+msgstr "Oppure una squadra (numero)"
+
+msgid "The number in the address of the team page on vakyr.com, for example 489 in vakyr.com/team/489. With a team, the league is ignored and at most 3 matches are shown."
+msgstr "Il numero che c’è nell’indirizzo della pagina della squadra su vakyr.com, per esempio 489 in vakyr.com/team/489. Con una squadra il campionato non conta e si vedono al massimo 3 partite."
+
+msgid "How many matches"
+msgstr "Quante partite"
+
+msgid "Match ID"
+msgstr "Codice della partita"
+
+msgid "The last part of the address of the match page on vakyr.com."
+msgstr "L’ultima parte dell’indirizzo della pagina della partita su vakyr.com."
+
+msgid "Colours"
+msgstr "Colori"
+
+msgid "Dark"
+msgstr "Scuro"
+
+msgid "Light"
+msgstr "Chiaro"
+
+msgid "Widget language"
+msgstr "Lingua del riquadro"
+
+msgid "Default from the settings (%s)"
+msgstr "Quella delle impostazioni (%s)"
+
+msgid "Affiliate code (optional)"
+msgstr "Codice affiliato (facoltativo)"
+
+msgid "Empty = the code saved in Settings → VAKYR (%s)."
+msgstr "Vuoto = il codice salvato in Impostazioni → VAKYR (%s)."
+
+msgid "Only for members of the VAKYR Affiliate programme. With a code the widget is advertising for VAKYR and the disclosure is written above it. Works in Italian, English and Spanish."
+msgstr "Solo per chi è nel programma Affiliati di VAKYR. Col codice il riquadro è pubblicità di VAKYR e la dichiarazione viene scritta sopra. Vale in italiano, inglese e spagnolo."
+
+msgid "Write the match ID in the side panel."
+msgstr "Scrivi il codice della partita nel pannello laterale."
+
+msgid "matches"
+msgstr "partite"
+
+msgid "Team"
+msgstr "Squadra"
+
+msgid "the match ID is missing or not valid. Copy it from the address of the match page on vakyr.com."
+msgstr "il codice della partita manca o non è valido. Copialo dall’indirizzo della pagina della partita su vakyr.com."
+
+msgid "choose a league for the predicted table: serie-a, premier-league, laliga, bundesliga or ligue-1."
+msgstr "scegli il campionato della classifica prevista: serie-a, premier-league, laliga, bundesliga oppure ligue-1."
+
+msgid "Default widget language"
+msgstr "Lingua predefinita del riquadro"
+
+msgid "Default affiliate code (optional)"
+msgstr "Codice affiliato predefinito (facoltativo)"
+
+msgid "The affiliate code was not saved: it must be 4 to 12 letters or digits, with no spaces."
+msgstr "Il codice affiliato non è stato salvato: deve avere da 4 a 12 lettere o cifre, senza spazi."
+
+msgid "VAKYR Widget"
+msgstr "VAKYR Widget"
+
+msgid "Used when a shortcode or a block does not choose a language. Team and league names are never translated."
+msgstr "Vale quando uno shortcode o un blocco non sceglie la lingua. I nomi di squadre e campionati non vengono mai tradotti."
+
+msgid "Only if you are in the VAKYR Affiliate programme. Leave it empty otherwise: the widget works the same and stays free."
+msgstr "Solo se sei nel programma Affiliati di VAKYR. Altrimenti lascialo vuoto: il riquadro funziona lo stesso e resta gratuito."
+
+msgid "With a code, the widget is advertising for VAKYR: the plugin writes the affiliate disclosure above every widget, and the links of the widget go through your invite. The code works only for widgets in Italian, English and Spanish."
+msgstr "Col codice il riquadro è pubblicità di VAKYR: il plugin scrive la dichiarazione di affiliazione sopra ogni riquadro, e i link del riquadro passano dal tuo invito. Il codice vale solo per i riquadri in italiano, inglese e spagnolo."
+
+msgid "The plugin does not contact VAKYR to check the code. If the code is not active, VAKYR ignores it and the widget is shown without your invite."
+msgstr "Il plugin non contatta VAKYR per controllare il codice. Se il codice non è attivo, VAKYR lo ignora e il riquadro si vede senza il tuo invito."
+
+msgid "Free football probabilities from VAKYR on your site: match probabilities (1X2, Over 2.5, BTTS) and the predicted league table. They update by themselves."
+msgstr "Le probabilità calcistiche gratuite di VAKYR sul tuo sito: probabilità delle partite (1X2, Over 2.5, GG) e classifica prevista del campionato. Si aggiornano da sole."
+
+msgid "How to show the widget"
+msgstr "Come mostrare il riquadro"
+
+msgid "In the block editor, add the block «VAKYR – football probabilities» and choose what to show in the side panel. Anywhere else, use the shortcode:"
+msgstr "Nell’editor a blocchi aggiungi il blocco «VAKYR – probabilità calcio» e scegli cosa mostrare nel pannello laterale. In qualsiasi altro punto usa lo shortcode:"
+
+msgid "The 5 biggest matches (today, or the next ones)."
+msgstr "Le 5 partite più importanti (di oggi, o le prossime)."
+
+msgid "Three matches of one league."
+msgstr "Tre partite di un campionato."
+
+msgid "The next matches of one team. The number is the one in the address of the team page on vakyr.com (vakyr.com/team/489)."
+msgstr "Le prossime partite di una squadra. Il numero è quello che c’è nell’indirizzo della pagina della squadra su vakyr.com (vakyr.com/team/489)."
+
+msgid "One match. The ID is the last part of the address of the match page on vakyr.com."
+msgstr "Una partita. Il codice è l’ultima parte dell’indirizzo della pagina della partita su vakyr.com."
+
+msgid "Predicted table: serie-a, premier-league, laliga, bundesliga, ligue-1."
+msgstr "Classifica prevista: serie-a, premier-league, laliga, bundesliga, ligue-1."
+
+msgid "Light colours (default: dark) · language of this widget (it, en, es, de, fr) · affiliate code of this widget."
+msgstr "Colori chiari (se manca: scuri) · lingua di questo riquadro (it, en, es, de, fr) · codice affiliato di questo riquadro."
+
+msgid "League keys:"
+msgstr "Chiavi dei campionati:"
+
+msgid "Good to know"
+msgstr "Da sapere"
+
+msgid "The widget is free and stays free. The numbers are statistical estimates, not guarantees. For adults only (18+)."
+msgstr "Il riquadro è gratuito e lo resta. I numeri sono stime statistiche, non garanzie. Solo per maggiorenni (18+)."
+
+msgid "VAKYR is not a betting operator, does not take bets and does not invite anyone to gamble."
+msgstr "VAKYR non è un operatore di scommesse, non raccoglie giocate e non invita nessuno a giocare."
+
+msgid "The widget is a frame served by vakyr.com (protected by Cloudflare). The plugin itself collects nothing and contacts no server. If your privacy policy lists third-party services, mention vakyr.com and Cloudflare."
+msgstr "Il riquadro è una cornice servita da vakyr.com (protetto da Cloudflare). Il plugin da parte sua non raccoglie niente e non contatta nessun server. Se la tua informativa elenca i servizi di terze parti, cita vakyr.com e Cloudflare."
+
+msgid "Shows the free VAKYR widget on your site: match probabilities (1X2, Over 2.5, BTTS) and the predicted league table. Statistical estimates, not guarantees. 18+."
+msgstr "Mostra sul tuo sito il riquadro gratuito di VAKYR: probabilità delle partite (1X2, Over 2.5, GG) e classifica prevista del campionato. Stime statistiche, non garanzie. 18+."
+
+msgid "The widget is shown on the published page and in the page preview. Nothing is loaded from vakyr.com inside the editor."
+msgstr "Il riquadro si vede sulla pagina pubblicata e nell’anteprima della pagina. Dentro l’editor non viene caricato niente da vakyr.com."
+
+msgid "Credit line"
+msgstr "Riga di credito"
+
+msgid "Show the line «Probabilities by VAKYR», with a link to vakyr.com, under each widget"
+msgstr "Mostra sotto ogni riquadro la riga «Probabilità di VAKYR», con il link a vakyr.com"
+
+msgid "Off until you turn it on: the choice is yours. The line is written in the language of the widget. With an affiliate code, its link goes through your invite."
+msgstr "Spenta finché non la accendi tu: la scelta è tua. La riga è scritta nella lingua del riquadro. Col codice affiliato il suo link passa dal tuo invito."
+
+msgid "VAKYR asks one thing: do not place the widget on gambling or betting sites, or next to gambling offers or operator ads."
+msgstr "VAKYR chiede una cosa: non mettere il riquadro su siti di gioco o scommesse, né accanto a offerte o pubblicità di operatori di gioco."
+
+msgid "VAKYR Football Widgets"
+msgstr "VAKYR Football Widgets"
+
+msgctxt "block title"
+msgid "VAKYR – football probabilities"
+msgstr "VAKYR – probabilità calcio"
+
+msgctxt "block description"
+msgid "Free match probabilities and predicted league table from VAKYR. Statistical estimates, not guarantees. 18+."
+msgstr "Probabilità delle partite e classifica prevista di VAKYR, gratis. Stime statistiche, non garanzie. 18+."
+
+msgctxt "block keyword"
+msgid "football"
+msgstr "calcio"
+
+msgctxt "block keyword"
+msgid "soccer"
+msgstr "partite"
+
+msgctxt "block keyword"
+msgid "calcio"
+msgstr "calcio"
+
+msgctxt "block keyword"
+msgid "probabilities"
+msgstr "probabilità"
